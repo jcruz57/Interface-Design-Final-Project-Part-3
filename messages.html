@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Messages | MavConnect Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="messages">
+
+<div class="shell">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<aside class="sidebar" aria-label="Main navigation">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">UTA</div>
+    <div><h2>MavConnect Hub</h2><span>UTA communication dashboard</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-page="home"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg><span>Home</span></a>
+    <a href="messages.html" data-page="messages"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 5h16v11H8l-4 3V5Z"/></svg><span>Messages</span></a>
+    <a href="announcements.html" data-page="announcements"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 13V9l14-5v14L4 13Zm0 0 2.2 6H10l-2-5.2M18 9.5h2.5M18 12.5h2.5"/></svg><span>Announcements</span></a>
+    <a href="notifications.html" data-page="notifications"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>Notifications</span></a>
+    <a href="reminders.html" data-page="reminders"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z"/></svg><span>Reminders</span></a>
+    <a href="settings.html" data-page="settings"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path stroke-width="1.8" d="m19.4 15 .1.1 1 1.7-2.1 2.1-1.8-1a8.5 8.5 0 0 1-2.1.9V21h-5v-2.2a8 8 0 0 1-2.1-.9l-1.8 1-2.1-2.1 1-1.8a8 8 0 0 1-.8-2H2.5v-3h2.2a8 8 0 0 1 .8-2l-1-1.8 2.1-2.1 1.8 1a8 8 0 0 1 2.1-.9V2h3v2.2a8 8 0 0 1 2.1.9l1.8-1 2.1 2.1-1 1.8a8 8 0 0 1 .8 2h2.2v3h-2.2a8 8 0 0 1-.9 2Z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="sidebar-footer"><small>Signed in as</small><strong>Emily Rodriguez · Student</strong></div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <header class="topbar">
+      <div class="title-wrap"><h1>Messages</h1><p>Search communication across Canvas, Outlook, Teams, and discussion boards.</p></div>
+      <div class="top-actions">
+        <button class="icon-btn text-only" id="increaseText" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="contrastQuick" aria-label="Toggle high contrast">◐</button>
+        <div class="avatar" aria-label="Emily Rodriguez profile">ER</div>
+      </div>
+    </header>
+
+<section class="card page-card">
+  <div class="toolbar">
+    <div class="filter-group"><button class="chip active">All</button><button class="chip">Canvas</button><button class="chip">Outlook</button><button class="chip">Teams</button><button class="chip">Discussions</button></div>
+    <div class="search" style="min-width:min(380px,100%)"><input id="messageSearch" aria-label="Search messages" placeholder="Search all messages..."></div>
+  </div>
+  <div class="message-list" id="messageList">
+    <div class="message" data-search="james patel cosc 3315 canvas project rubric"><div class="message-avatar">JP</div><div class="message-content"><strong>Dr. James Patel</strong><span>The project rubric was updated. The database section now includes a short usability explanation.</span><div class="meta"><span class="course-chip">COSC 3315</span><span class="badge">Canvas</span><span class="badge priority">Priority</span><span class="time">Today · 5:42 PM</span></div></div></div>
+    <div class="message" data-search="advising registration outlook appointment"><div class="message-avatar">AA</div><div class="message-content"><strong>Academic Advising</strong><span>Your appointment is confirmed. Bring your updated degree plan and a list of classes you are considering.</span><div class="meta"><span class="badge">Outlook</span><span class="time">Today · 4:58 PM</span></div></div></div>
+    <div class="message" data-search="group project teams meeting cse 4308"><div class="message-avatar">GT</div><div class="message-content"><strong>Group Project Team</strong><span>Meeting moved to 6:30 PM. The updated Teams link is in the group chat.</span><div class="meta"><span class="course-chip">CSE 4308</span><span class="badge">Teams</span><span class="time">Today · 3:35 PM</span></div></div></div>
+    <div class="message" data-search="discussion board exam review question"><div class="message-avatar">DB</div><div class="message-content"><strong>Course Discussion Board</strong><span>A new answer was posted to your question about the exam review material.</span><div class="meta"><span class="course-chip">MATH 2326</span><span class="badge">Discussion</span><span class="time">Today · 1:16 PM</span></div></div></div>
+    <div class="message" data-search="professor office hours teams"><div class="message-avatar">JP</div><div class="message-content"><strong>Dr. James Patel</strong><span>Virtual office hours will begin at 2:00 PM tomorrow through Teams.</span><div class="meta"><span class="course-chip">COSC 3315</span><span class="badge">Teams</span><span class="time">Yesterday · 6:10 PM</span></div></div></div>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

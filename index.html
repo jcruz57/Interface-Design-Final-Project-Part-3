@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | MavConnect Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<div class="shell">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<aside class="sidebar" aria-label="Main navigation">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">UTA</div>
+    <div><h2>MavConnect Hub</h2><span>UTA communication dashboard</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-page="home"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg><span>Home</span></a>
+    <a href="messages.html" data-page="messages"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 5h16v11H8l-4 3V5Z"/></svg><span>Messages</span></a>
+    <a href="announcements.html" data-page="announcements"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 13V9l14-5v14L4 13Zm0 0 2.2 6H10l-2-5.2M18 9.5h2.5M18 12.5h2.5"/></svg><span>Announcements</span></a>
+    <a href="notifications.html" data-page="notifications"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>Notifications</span></a>
+    <a href="reminders.html" data-page="reminders"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z"/></svg><span>Reminders</span></a>
+    <a href="settings.html" data-page="settings"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path stroke-width="1.8" d="m19.4 15 .1.1 1 1.7-2.1 2.1-1.8-1a8.5 8.5 0 0 1-2.1.9V21h-5v-2.2a8 8 0 0 1-2.1-.9l-1.8 1-2.1-2.1 1-1.8a8 8 0 0 1-.8-2H2.5v-3h2.2a8 8 0 0 1 .8-2l-1-1.8 2.1-2.1 1.8 1a8 8 0 0 1 2.1-.9V2h3v2.2a8 8 0 0 1 2.1.9l1.8-1 2.1 2.1-1 1.8a8 8 0 0 1 .8 2h2.2v3h-2.2a8 8 0 0 1-.9 2Z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="sidebar-footer"><small>Signed in as</small><strong>Emily Rodriguez · Student</strong></div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <header class="topbar">
+      <div class="title-wrap"><h1>Home</h1><p>A centralized view of school communication, deadlines, and updates.</p></div>
+      <div class="top-actions">
+        <button class="icon-btn text-only" id="increaseText" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="contrastQuick" aria-label="Toggle high contrast">◐</button>
+        <div class="avatar" aria-label="Emily Rodriguez profile">ER</div>
+      </div>
+    </header>
+
+<section class="card hero">
+  <h2>Everything important from UTA in one place.</h2>
+  <p>MavConnect Hub brings together communication from Canvas, Outlook, Microsoft Teams, discussion boards, and student messages so users spend less time switching apps and more time focusing on classes and campus responsibilities.</p>
+  <div class="hero-actions"><a class="btn primary" href="messages.html">Search all messages</a><a class="btn" href="reminders.html">View reminders</a></div>
+</section>
+
+<div class="priority-banner card" role="status">
+  <strong>Priority update:</strong> COSC 3315 project instructions were updated in Canvas. The deadline remains Friday at 11:59 PM.
+</div>
+
+<section class="grid">
+  <div class="stack">
+    <section class="card section-card">
+      <div class="section-heading"><div><h3>Search across connected platforms</h3><p>Find messages, announcements, courses, or people without remembering which app contained them.</p></div></div>
+      <div class="search"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke-width="1.8"/><path d="m16.5 16.5 4 4" stroke-width="1.8"/></svg><input id="homeSearch" aria-label="Search communications" placeholder="Search Canvas, Outlook, Teams, discussions..."></div>
+      <div class="message-list" id="homeMessageList">
+        <div class="message" data-search="cosc 3315 canvas professor patel project instructions"><div class="message-avatar">JP</div><div class="message-content"><strong>Dr. James Patel</strong><span>Project instructions have been updated. Please review the rubric before Friday.</span><div class="meta"><span class="course-chip">COSC 3315</span><span class="badge">Canvas</span><span class="time">18 min ago</span></div></div></div>
+        <div class="message" data-search="advisor registration outlook degree plan"><div class="message-avatar">AA</div><div class="message-content"><strong>Academic Advising</strong><span>Your registration advising appointment is confirmed for next Tuesday.</span><div class="meta"><span class="badge">Outlook</span><span class="time">1 hr ago</span></div></div></div>
+        <div class="message" data-search="teams group project classmates meeting"><div class="message-avatar">GT</div><div class="message-content"><strong>Group Project Team</strong><span>Meeting moved to 6:30 PM. I added the new Teams link.</span><div class="meta"><span class="course-chip">CSE 4308</span><span class="badge">Teams</span><span class="time">2 hrs ago</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="card section-card">
+      <div class="section-heading"><div><h3>Connected platforms</h3><p>This front-end demo represents the services that could be integrated later.</p></div><button class="btn soft">Manage</button></div>
+      <div class="platform-grid">
+        <div class="platform"><div class="platform-icon">C</div><b>Canvas</b><small>Connected</small></div>
+        <div class="platform"><div class="platform-icon">O</div><b>Outlook</b><small>Connected</small></div>
+        <div class="platform"><div class="platform-icon">T</div><b>Teams</b><small>Connected</small></div>
+        <div class="platform"><div class="platform-icon">DB</div><b>Discussions</b><small>Connected</small></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="stack">
+    <section class="card section-card">
+      <div class="section-heading"><div><h3>Quick access</h3><p>Designed around common student and faculty tasks.</p></div></div>
+      <div class="quick-links">
+        <a class="quick" href="messages.html"><div class="mini-icon">💬</div><b>Messages</b><span>Search by course, person, or platform</span></a>
+        <a class="quick" href="announcements.html"><div class="mini-icon">📣</div><b>Announcements</b><span>Important course and campus updates</span></a>
+        <a class="quick" href="notifications.html"><div class="mini-icon">🔔</div><b>Priority alerts</b><span>Keep urgent items from getting buried</span></a>
+        <a class="quick" href="reminders.html"><div class="mini-icon">✓</div><b>Reminders</b><span>Track deadlines and meetings</span></a>
+      </div>
+    </section>
+
+    <section class="card section-card">
+      <div class="section-heading"><div><h3>Today's important items</h3><p>A simple combined view of communication and deadlines.</p></div></div>
+      <div class="feed">
+        <div class="feed-item"><div class="feed-dot"></div><div><p><b>COSC 3315:</b> Updated project instructions from Dr. Patel.</p><small>Canvas · Today at 5:42 PM</small></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div><p><b>Advising:</b> Registration appointment confirmed.</p><small>Outlook · Today at 4:58 PM</small></div></div>
+        <div class="feed-item"><div class="feed-dot"></div><div><p><b>Group meeting:</b> Teams meeting begins at 6:30 PM tomorrow.</p><small>Teams · Today at 3:35 PM</small></div></div>
+      </div>
+    </section>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

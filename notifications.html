@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notifications | MavConnect Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="notifications">
+
+<div class="shell">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<aside class="sidebar" aria-label="Main navigation">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">UTA</div>
+    <div><h2>MavConnect Hub</h2><span>UTA communication dashboard</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-page="home"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg><span>Home</span></a>
+    <a href="messages.html" data-page="messages"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 5h16v11H8l-4 3V5Z"/></svg><span>Messages</span></a>
+    <a href="announcements.html" data-page="announcements"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 13V9l14-5v14L4 13Zm0 0 2.2 6H10l-2-5.2M18 9.5h2.5M18 12.5h2.5"/></svg><span>Announcements</span></a>
+    <a href="notifications.html" data-page="notifications"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>Notifications</span></a>
+    <a href="reminders.html" data-page="reminders"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z"/></svg><span>Reminders</span></a>
+    <a href="settings.html" data-page="settings"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path stroke-width="1.8" d="m19.4 15 .1.1 1 1.7-2.1 2.1-1.8-1a8.5 8.5 0 0 1-2.1.9V21h-5v-2.2a8 8 0 0 1-2.1-.9l-1.8 1-2.1-2.1 1-1.8a8 8 0 0 1-.8-2H2.5v-3h2.2a8 8 0 0 1 .8-2l-1-1.8 2.1-2.1 1.8 1a8 8 0 0 1 2.1-.9V2h3v2.2a8 8 0 0 1 2.1.9l1.8-1 2.1 2.1-1 1.8a8 8 0 0 1 .8 2h2.2v3h-2.2a8 8 0 0 1-.9 2Z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="sidebar-footer"><small>Signed in as</small><strong>Emily Rodriguez · Student</strong></div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <header class="topbar">
+      <div class="title-wrap"><h1>Notifications</h1><p>Priority alerts help important changes stand out from routine activity.</p></div>
+      <div class="top-actions">
+        <button class="icon-btn text-only" id="increaseText" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="contrastQuick" aria-label="Toggle high contrast">◐</button>
+        <div class="avatar" aria-label="Emily Rodriguez profile">ER</div>
+      </div>
+    </header>
+
+<section class="card page-card">
+  <div class="toolbar">
+    <div class="filter-group"><button class="chip active">All</button><button class="chip">Priority</button><button class="chip">Unread</button></div>
+    <button class="btn danger" id="clearNotifications">Clear all</button>
+  </div>
+  <div class="notification-list" id="notificationList">
+    <div class="notice"><div class="notice-icon">!</div><div class="notice-content"><strong>Project instructions updated</strong><span>Dr. Patel changed the COSC 3315 project rubric in Canvas.</span></div><span class="badge priority">Priority</span></div>
+    <div class="notice"><div class="notice-icon">📅</div><div class="notice-content"><strong>Advising appointment confirmed</strong><span>Your registration appointment is next Tuesday at 1:30 PM.</span></div><span class="badge">Outlook</span></div>
+    <div class="notice"><div class="notice-icon">👥</div><div class="notice-content"><strong>Group meeting time changed</strong><span>Your CSE 4308 Teams meeting was moved to 6:30 PM tomorrow.</span></div><span class="badge priority">Updated</span></div>
+    <div class="notice"><div class="notice-icon">💬</div><div class="notice-content"><strong>New discussion reply</strong><span>A classmate replied to your exam review question.</span></div><span class="badge">Discussion</span></div>
+    <div class="notice"><div class="notice-icon">✓</div><div class="notice-content"><strong>Canvas sync completed</strong><span>Your latest Canvas announcements and course messages are up to date.</span></div><span class="badge success">Synced</span></div>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

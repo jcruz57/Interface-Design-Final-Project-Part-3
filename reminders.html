@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reminders | MavConnect Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reminders">
+
+<div class="shell">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<aside class="sidebar" aria-label="Main navigation">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">UTA</div>
+    <div><h2>MavConnect Hub</h2><span>UTA communication dashboard</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-page="home"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg><span>Home</span></a>
+    <a href="messages.html" data-page="messages"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 5h16v11H8l-4 3V5Z"/></svg><span>Messages</span></a>
+    <a href="announcements.html" data-page="announcements"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 13V9l14-5v14L4 13Zm0 0 2.2 6H10l-2-5.2M18 9.5h2.5M18 12.5h2.5"/></svg><span>Announcements</span></a>
+    <a href="notifications.html" data-page="notifications"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>Notifications</span></a>
+    <a href="reminders.html" data-page="reminders"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z"/></svg><span>Reminders</span></a>
+    <a href="settings.html" data-page="settings"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path stroke-width="1.8" d="m19.4 15 .1.1 1 1.7-2.1 2.1-1.8-1a8.5 8.5 0 0 1-2.1.9V21h-5v-2.2a8 8 0 0 1-2.1-.9l-1.8 1-2.1-2.1 1-1.8a8 8 0 0 1-.8-2H2.5v-3h2.2a8 8 0 0 1 .8-2l-1-1.8 2.1-2.1 1.8 1a8 8 0 0 1 2.1-.9V2h3v2.2a8 8 0 0 1 2.1.9l1.8-1 2.1 2.1-1 1.8a8 8 0 0 1 .8 2h2.2v3h-2.2a8 8 0 0 1-.9 2Z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="sidebar-footer"><small>Signed in as</small><strong>Emily Rodriguez · Student</strong></div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <header class="topbar">
+      <div class="title-wrap"><h1>Reminders</h1><p>Keep deadlines, advising appointments, office hours, and group meetings organized.</p></div>
+      <div class="top-actions">
+        <button class="icon-btn text-only" id="increaseText" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="contrastQuick" aria-label="Toggle high contrast">◐</button>
+        <div class="avatar" aria-label="Emily Rodriguez profile">ER</div>
+      </div>
+    </header>
+
+<section class="card page-card">
+  <div class="toolbar">
+    <div class="filter-group"><button class="chip active">Today</button><button class="chip">Upcoming</button><button class="chip">Completed</button><button class="chip">By course</button></div>
+    <button class="btn primary" id="openReminderModal">+ Add reminder</button>
+  </div>
+  <div class="reminder-list" id="reminderList">
+    <div class="reminder"><button class="reminder-check" aria-label="Mark project reflection complete"></button><div class="reminder-content"><strong>Review COSC 3315 project rubric</strong><span>Today · 9:00 PM · COSC 3315</span></div><span class="badge priority">Today</span></div>
+    <div class="reminder"><button class="reminder-check" aria-label="Mark advising preparation complete"></button><div class="reminder-content"><strong>Prepare questions for advising appointment</strong><span>Monday · 7:00 PM · Advising</span></div><span class="badge">Monday</span></div>
+    <div class="reminder"><button class="reminder-check" aria-label="Mark group meeting complete"></button><div class="reminder-content"><strong>CSE 4308 group meeting</strong><span>Tomorrow · 6:30 PM · Teams</span></div><span class="badge">Tomorrow</span></div>
+    <div class="reminder done"><button class="reminder-check" aria-label="Mark completed task incomplete">✓</button><div class="reminder-content"><strong>Reply to discussion board</strong><span>Completed today · 1:35 PM · MATH 2326</span></div><span class="badge success">Done</span></div>
+  </div>
+</section>
+<div class="modal" id="reminderModal" role="dialog" aria-modal="true" aria-labelledby="reminderModalTitle">
+  <div class="modal-card">
+    <h3 id="reminderModalTitle">Add a reminder</h3>
+    <div class="field"><label for="reminderTitle">Reminder</label><input id="reminderTitle" placeholder="What do you need to remember?"></div>
+    <div class="field"><label for="reminderWhen">When</label><input id="reminderWhen" type="datetime-local"></div>
+    <div class="field"><label for="reminderCategory">Course or category</label><select id="reminderCategory"><option>COSC 3315</option><option>CSE 4308</option><option>MATH 2326</option><option>Advising</option><option>Personal</option></select></div>
+    <div class="modal-actions"><button class="btn" id="closeReminderModal">Cancel</button><button class="btn primary" id="saveReminder">Save reminder</button></div>
+  </div>
+</div>
+
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

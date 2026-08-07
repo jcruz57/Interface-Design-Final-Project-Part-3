@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Announcements | MavConnect Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="announcements">
+
+<div class="shell">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<aside class="sidebar" aria-label="Main navigation">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">UTA</div>
+    <div><h2>MavConnect Hub</h2><span>UTA communication dashboard</span></div>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-page="home"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5Z"/></svg><span>Home</span></a>
+    <a href="messages.html" data-page="messages"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 5h16v11H8l-4 3V5Z"/></svg><span>Messages</span></a>
+    <a href="announcements.html" data-page="announcements"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M4 13V9l14-5v14L4 13Zm0 0 2.2 6H10l-2-5.2M18 9.5h2.5M18 12.5h2.5"/></svg><span>Announcements</span></a>
+    <a href="notifications.html" data-page="notifications"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><span>Notifications</span></a>
+    <a href="reminders.html" data-page="reminders"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z"/></svg><span>Reminders</span></a>
+    <a href="settings.html" data-page="settings"><svg fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="1.8" d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path stroke-width="1.8" d="m19.4 15 .1.1 1 1.7-2.1 2.1-1.8-1a8.5 8.5 0 0 1-2.1.9V21h-5v-2.2a8 8 0 0 1-2.1-.9l-1.8 1-2.1-2.1 1-1.8a8 8 0 0 1-.8-2H2.5v-3h2.2a8 8 0 0 1 .8-2l-1-1.8 2.1-2.1 1.8 1a8 8 0 0 1 2.1-.9V2h3v2.2a8 8 0 0 1 2.1.9l1.8-1 2.1 2.1-1 1.8a8 8 0 0 1 .8 2h2.2v3h-2.2a8 8 0 0 1-.9 2Z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="sidebar-footer"><small>Signed in as</small><strong>Emily Rodriguez · Student</strong></div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <header class="topbar">
+      <div class="title-wrap"><h1>Announcements</h1><p>Course, advising, and campus updates in one consistent view.</p></div>
+      <div class="top-actions">
+        <button class="icon-btn text-only" id="increaseText" aria-label="Increase text size">A+</button>
+        <button class="icon-btn" id="contrastQuick" aria-label="Toggle high contrast">◐</button>
+        <div class="avatar" aria-label="Emily Rodriguez profile">ER</div>
+      </div>
+    </header>
+
+<section class="card page-card">
+  <div class="toolbar">
+    <div class="filter-group"><button class="chip active">All</button><button class="chip">Courses</button><button class="chip">Campus</button><button class="chip">Advising</button></div>
+    <div class="search" style="min-width:min(350px,100%)"><input id="announcementSearch" aria-label="Search announcements" placeholder="Search announcements..."></div>
+  </div>
+  <div class="feed" id="announcementList">
+    <div class="feed-item" data-search="cosc 3315 canvas project instructions"><div class="feed-dot"></div><div><p><b>COSC 3315 project instructions updated</b><br>Review the revised rubric and the added usability requirement before submission.</p><small>Canvas · Dr. Patel · Today at 5:42 PM</small></div></div>
+    <div class="feed-item" data-search="registration advising fall enrollment"><div class="feed-dot"></div><div><p><b>Fall registration advising appointments available</b><br>Students can now schedule appointments to review degree plans and upcoming course options.</p><small>Academic Advising · Today at 2:30 PM</small></div></div>
+    <div class="feed-item" data-search="campus tutoring finals exam support"><div class="feed-dot"></div><div><p><b>Extended tutoring hours during finals</b><br>Several tutoring centers will remain open later during the final exam period.</p><small>Campus Services · Yesterday at 4:20 PM</small></div></div>
+    <div class="feed-item" data-search="teams office hours professor"><div class="feed-dot"></div><div><p><b>Virtual office hours added</b><br>Dr. Patel added an extra Teams office hour session for students working on the final project.</p><small>Teams · Yesterday at 1:15 PM</small></div></div>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
